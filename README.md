@@ -1,5 +1,8 @@
 # AstroStay | Stargazing near Acadia
 
+[🔭 Try the Interactive Demo](https://huggingface.co/spaces/saloni-singh4/AstroStay)
+
+Explore a sample Saturn viewing scenario using saved forecast data and compare two properties across different viewing hours.
 A clear forecast doesn’t help if a tree blocks your telescope. On a trip to Acadia National Park, trees and a nearby building blocked my view from our accommodation. That experience led me to ask a question I couldn’t answer from a typical rental listing. **Which property gives me the most chances to see a particular planet during my stay?**
 
 I built AstroStay as a Python prototype for my MS in Business Analytics at UMass Amherst. It compares five fictional stays near Acadia and explains why a target may be visible from one location but blocked at another.
